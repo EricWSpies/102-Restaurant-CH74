@@ -3,12 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="mystyle.css"
-    <title>Document</title>
+    <link rel="stylesheet" href="mystyle.css">
+    <title>Wolfs | Restaurant</title>
 </head>
 <body>
     <header>
-        <div>
+        <div class="navigation">
             <h1>Wolfs</h1>
             <nav>
                 <a href="index.html">Home</a>
@@ -19,23 +19,48 @@
     </header>
 
     <main>
-        <div class="dish-month">
-            <div class="dish-month-img"
-                <img src"" alt="">
+        <h2 class="section-title">Dish of the Month</h2>
+        <div class="dish-month-container">
+            <div class="dish-month-img">
+                <img src="Burger Image 1.webp" alt="Juicy burger with melted cheese">
             </div>
-            <div class="dish-month-text"
-                <h2>Healthy salad</h2>
-                <p>lorem ipsum</p>
-                <div>
-                    <p>$39.00</p>
-                    <a href="#">Order now</a>
+            <div class="dish-month-text">
+                <span class="badge">Chef's pick</span>
+                <h2>Juicy Burger</h2>
+                <p>The Caramelized Onion Melt: A thick, flame-grilled beef patty with a deep char. It's topped with melted Swiss-style cheese and a tangle of slow-cooked, golden-brown onions. Ripe tomato slices, crisp butter lettuce and a sweet-tangy tomato relish sit on a toasted, buttery sesame seed bun.</p>
+                <div class="dish-price">
+                    <p class="price">$39.00</p>
+                    <a class="btn" href="#">Order now</a>
                 </div>
+            </div>
         </div>
     </main>
 
-    <section>
+    <section class="dish-options-section">
+        <h2 class="section-title">More Dishes</h2>
+        <div class="dish-options-container">
+            <article class="dish-option">
+                <img src="dish-2.jpg" alt="Grilled steak with vegetables">
+                <div class="dish-option-body">
+                    <p class="price">$40.00</p>
+                    <h3>Grilled Steak</h3>
+                    <p>Grilled T-Bone with Charred Vegetables: A thick-cut, bone-in T-bone steak, seared over an open flame with bold grill marks. It's finished with cracked pepper and flaky sea salt. It's served with smoky grilled asparagus, zucchini, red onion, mushrooms and sweet red peppers, all blistered until tender and caramelized.</p>
+                </div>
+            </article>
 
+            <article class="dish-option">
+                <img src="dish-3.jpg" alt="Fresh pasta with tomato sauce">
+                <div class="dish-option-body">
+                    <p class="price">$30.00</p>
+                    <h3>Fresh Pasta</h3>
+                    <p>Spaghetti al Pomodoro Fresco: Al dente spaghetti tossed in a chunky, rustic tomato sauce. The sauce is made with ripe tomatoes, garlic, fresh herbs and a touch of chili. It's finished with a snowfall of freshly grated Parmesan.</p>
+                </div>
+            </article>
+        </div>
     </section>
-    
+
+    <footer class="site-footer">
+        <p>&copy; Wolfs Restaurant</p>
+    </footer>
 </body>
 </html>

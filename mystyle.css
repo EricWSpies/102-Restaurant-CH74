@@ -1,8 +1,223 @@
 /*global*/
-body{
-    font-family: Arial;
-    background-color: antiquewhite;
+
+* {
+    box-sizing: border-box;   /* padding no longer makes elements wider */
 }
+
+:root {
+    --accent: #e8590c;        /* change this one color to re-theme the site */
+    --accent-dark: #c44a08;
+    --dark: #2b2118;
+    --card: #fffaf3;
+}
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: antiquewhite;
+    color: var(--dark);
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;      /* footer sticks to the bottom */
+}
+
+a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+
+img{
+    max-width: 100%;
+    display: block;
+
+}
+
+.section-title {
+    text-align: center;
+    font-size: 2rem;
+    margin: 40px 0 20px;
+}
+
+.price {
+    color: var(--accent);
+    font-size: 1.4rem;
+    font-weight: bold;
+    margin: 0;
+}
+
 /*header*/
 
-/*dish-month*/
+header {
+    background-color: var(--dark);
+    color: white;
+    padding: 15px 0;
+    position: sticky;         /* stays at top while scrolling */
+    top: 0;
+    z-index: 10;
+}
+
+.navigation {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 30px;
+}
+
+nav a {
+    margin-right: 0;
+    color: white;
+    padding-bottom: 4px;
+    border-bottom: 2px solid transparent;
+    transition: border-color 0.2s, color 0.2s;
+}
+
+nav a:hover {
+    color: var(--accent);
+    border-bottom-color: var(--accent);
+}
+
+.navigation h1 {
+    margin: 0;
+    color: var(--accent);
+}
+
+nav {
+    display: flex;
+    gap: 24px;
+} 
+
+nav a {
+    margin-right: 0;
+    color: white;
+    padding-bottom: 4px;
+    border-bottom: 2px solid transparent;
+    transition: border-color 0.2s, color 0.2s;
+}
+
+/* dish of the month */
+.dish-month-container {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 30px;
+    background-color: var(--card);
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+}
+
+.dish-month-img,
+.dish-month-text {
+    flex: 1 1 0;
+    min-width: 0;
+}
+
+.dish-month-img {
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.dish-month-img img {
+    width: 100%;
+    transition: transform 0.4s;
+}
+
+.dish-month-img img:hover {
+    transform: scale(1.05);
+}
+
+.dish-month-text {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+.dish-month-text h2 { margin: 0; font-size: 2rem; }
+.dish-month-text p  { margin: 0; }
+
+.dish-price {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    margin-top: 8px;
+}
+
+.btn {
+    background-color: var(--accent);
+    color: white;
+    padding: 12px 24px;
+    border-radius: 8px;
+    transition: background-color 0.2s, transform 0.2s;
+}
+
+.btn:hover {
+    background-color: var(--accent-dark);
+    transform: translateY(-2px);
+}
+
+
+
+/* more dishes */
+.dish-options-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    max-width: 1000px;
+    margin: 0 auto 60px;
+}
+
+.dish-option {
+    flex: 1 1 300px;
+    display: flex;
+    flex-direction: column;      /* image on top, text below */
+    background-color: var(--card);
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.dish-option-body {
+    flex: 1;                     /* equal card heights */
+    padding: 20px;
+}
+
+/* footer */
+.site-footer {
+    margin-top: auto;
+    background-color: var(--dark);
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.site-footer p { margin: 0; }
+
+/* mobile */
+@media (max-width: 700px) {
+    .navigation {
+        flex-direction: column;
+    }
+
+    .dish-month-container {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .dish-options-container {
+        flex-direction: column;
+    }
+
+    .dish-option {
+        flex-basis: auto;
+    }
+}
