@@ -5,7 +5,7 @@
 }
 
 :root {
-    --accent: #e8590c;        /* change this one color to re-theme the site */
+    --accent: #a55e38;        /* change this one color to re-theme the site */
     --accent-dark: #c44a08;
     --dark: #2b2118;
     --card: #fffaf3;
@@ -30,7 +30,7 @@ a {
 
 img{
     max-width: 100%;
-    display: block;
+    display: -moz-box;
 
 }
 
