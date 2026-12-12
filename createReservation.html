@@ -9,7 +9,7 @@
 </head>
 <body>
     <header class="site-init">
-        <h1>My restaurant</h1>
+        <h1>Wolfs</h1>
         <nav class="navigation">
             <a href="index.html">Home</a>
             <a href="reservations.html">Reservations</a>
@@ -21,7 +21,7 @@
             <div class="reservation-header">
                 
                 <h1>Reserve your table</h1>
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nam voluptas nobis officia nesciunt. </p>
+                <p>Book your table at Wolfs in a few steps. Choose your date and time, enter the guest name and party size, and we'll hold your seat. Reservations are recommended for dinner and weekends. Please arrive within 15 minutes of your booking time, and let us know at least 24 hours ahead if you need to cancel or change it. For parties of more than 8, call us at [888-867-5309].</p>
             </div>
             <form class="reservation-form">
                 <!-- Date, Time, Guest Name, Party Size, Status. -->
@@ -34,6 +34,28 @@
                     <label>Time:</label>
                     <input type="time">
                 </div>
+
+                  <div class="input-group">
+                    <label>Guest Name:</label>
+                    <input type="text">
+                </div>
+
+                  <div class="input-group">
+                    <label>Party Size:</label>
+                    <input type="number" id="Confirmed" name="Confirmed">
+                </div>
+
+                  <div class="input-group">
+                    <label>Status:</label>
+                     <label for="Confirmed">Confirmed</label>
+                    <input type="checkbox" id="Confirmed" name="Confirmed">
+                    <label for="Pending">Pending</label><input type="checkbox" id="Pending" name="Pending">
+                    <label for="Cancel">Cancel</label>
+                    <input type="checkbox" id="Cancel" name="Cancel">
+                    <label for="Other">Other</label>
+                    <input type="checkbox" id="Other" name="Other">
+                </div>
+                 
 
                 
             </form>

@@ -26,3 +26,13 @@ input,select{
     font-size: 18px;
     width: 60%;
 }
+
+.navigation {
+    justify-content: center;
+    flex-direction: column;   /* logo above links */
+    text-align: center;
+}
+
+header{
+    text-align: center;
+}
