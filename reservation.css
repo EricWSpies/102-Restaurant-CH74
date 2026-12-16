@@ -63,3 +63,38 @@ background: var(--row-alt);
 tbody tr:hover {
 background: #e8f0fe;
 }
+
+/*tablet design*/
+@media ( (min-width:601px) and (max-width:768px)) {
+    header{
+        background-color: rgb(238, 34, 34);
+        text-align: center;
+
+    }
+
+    p {
+        width: 65%;
+        font-size: 20px;
+    }
+
+    a {
+        display: none;
+
+    }
+
+    main {
+        height: 70vh;
+    }
+}
+
+/*phone design*/
+
+@media(max-width:600px) {
+    header {
+        background-color: rgb(223, 187, 167);
+    }
+    p {
+        width: 90%;
+        font-size: 22px;
+    }
+}
