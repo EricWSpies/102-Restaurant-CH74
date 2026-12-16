@@ -1,0 +1,107 @@
+.payment-form fieldset{
+    border: none;
+    border-top: 1px solid #ddd;
+    margin: 0 0 20px;
+    padding: 15px 0 0;
+}
+.payment-form legend{
+    font-weight: bold;
+    font-size: 1.1rem;
+    padding: 0 10px 0 0;
+}
+
+.payment-form input:focus{
+    outline: 2px solid #8b1e2d;
+    border-color: #8b1e2d;
+}
+.payment-form input.invalid{
+    border-color: #c0392b;
+    background: #fdf2f1;
+}
+
+.tip-options{
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+.tip-chip{
+    width: auto;
+    cursor: pointer;
+}
+.tip-chip input{
+    position: absolute;
+    opacity: 0;
+    width: 0;
+}
+.tip-chip span{
+    display: inline-block;
+    padding: 8px 18px;
+    border: 1px solid gray;
+    border-radius: 20px;
+}
+.tip-chip input:checked + span{
+    background: #8b1e2d;
+    border-color: #8b1e2d;
+    color: white;
+}
+.tip-chip input:focus-visible + span{
+    outline: 2px solid #8b1e2d;
+    outline-offset: 2px;
+}
+
+.summary{
+    background: #f7f4f1;
+    border-radius: 8px;
+    padding: 15px 20px;
+    margin-bottom: 20px;
+}
+.summary div{
+    display: flex;
+    justify-content: space-between;
+    padding: 4px 0;
+}
+.summary .total{
+    border-top: 1px solid #ccc;
+    margin-top: 6px;
+    padding-top: 10px;
+    font-weight: bold;
+    font-size: 1.15rem;
+}
+
+.pay-btn{
+    width: 100%;
+    padding: 14px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: white;
+    background: #8b1e2d;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+.pay-btn:hover{ background: #6f1623; }
+.pay-btn:disabled{ background: #999; cursor: wait; }
+
+.form-error{
+    color: #c0392b;
+    margin: 0 0 12px;
+}
+.fine-print{
+    text-align: center;
+    font-size: 0.85rem;
+    color: #666;
+}
+.success{
+    text-align: center;
+    padding: 40px 30px;
+}
+
+@media (max-width: 600px){
+    .payment-form .input-group{
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .payment-form label{ width: 100%; margin-bottom: 4px; }
+    .payment-form input{ width: 100%; box-sizing: border-box; }
+    .tip-chip{ width: auto; }
+}

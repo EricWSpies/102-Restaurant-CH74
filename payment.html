@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="mystyle.css">
+    <link rel="stylesheet" href="createReservation.css">
+    <link rel="stylesheet" href="payment.css">
+    <title>Payment | Wolfs</title>
+</head>
+<body>
+    <header class="site-init">
+        <h1>Wolfs</h1>
+        <nav class="navigation">
+            <a href="index.html">Home</a>
+            <a href="reservations.html">Reservations</a>
+            <a href="createReservation.html">Create a reservation</a>
+            <a href="payment.html">Payment</a>
+        </nav>
+    </header>
+
+    <main>
+        <div class="reservation-wrapper">
+            <div class="reservation-header">
+                <h1>Secure your table</h1>
+                <p>A refundable deposit holds your reservation. It is applied to your final bill, and cancellations made at least 24 hours ahead are refunded in full.</p>
+            </div>
+
+            <form class="reservation-form payment-form" id="paymentForm" novalidate>
+
+                <fieldset>
+                    <legend>Reservation</legend>
+                    <div class="input-group">
+                        <label for="payDate">Date</label>
+                        <input type="date" id="payDate" name="date" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="payTime">Time</label>
+                        <input type="time" id="payTime" name="time" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="payName">Guest Name</label>
+                        <input type="text" id="payName" name="guestName" autocomplete="name" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="partySize">Party Size</label>
+                        <input type="number" id="partySize" name="partySize" min="1" max="8" value="2" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="payEmail">Email</label>
+                        <input type="email" id="payEmail" name="email" autocomplete="email" required>
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Tip</legend>
+                    <div class="tip-options" role="radiogroup" aria-label="Tip amount">
+                        <label class="tip-chip"><input type="radio" name="tip" value="0" checked><span>None</span></label>
+                        <label class="tip-chip"><input type="radio" name="tip" value="0.15"><span>15%</span></label>
+                        <label class="tip-chip"><input type="radio" name="tip" value="0.18"><span>18%</span></label>
+                        <label class="tip-chip"><input type="radio" name="tip" value="0.20"><span>20%</span></label>
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Card details</legend>
+                    <div class="input-group">
+                        <label for="cardName">Name on Card</label>
+                        <input type="text" id="cardName" name="cardName" autocomplete="cc-name" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="cardNumber">Card Number</label>
+                        <input type="text" id="cardNumber" name="cardNumber" inputmode="numeric"
+                               autocomplete="cc-number" placeholder="1234 5678 9012 3456" maxlength="19" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="cardExp">Expiry</label>
+                        <input type="text" id="cardExp" name="cardExp" inputmode="numeric"
+                               autocomplete="cc-exp" placeholder="MM/YY" maxlength="5" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="cardCvc">CVC</label>
+                        <input type="text" id="cardCvc" name="cardCvc" inputmode="numeric"
+                               autocomplete="cc-csc" placeholder="123" maxlength="4" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="billZip">Billing ZIP</label>
+                        <input type="text" id="billZip" name="zip" inputmode="numeric"
+                               autocomplete="postal-code" maxlength="10" required>
+                    </div>
+                </fieldset>
+
+                <div class="summary" aria-live="polite">
+                    <div><span>Deposit (<span id="sumGuests">2</span> × $10)</span><span id="sumDeposit">$20.00</span></div>
+                    <div><span>Tip</span><span id="sumTip">$0.00</span></div>
+                    <div class="total"><span>Total</span><span id="sumTotal">$20.00</span></div>
+                </div>
+
+                <p class="form-error" id="formError" role="alert" hidden></p>
+                <button type="submit" class="pay-btn" id="payBtn">Pay $20.00</button>
+                <p class="fine-print">Cancel or change at least 24 hours ahead. Parties over 8, call [888-867-5309].</p>
+            </form>
+
+            <div class="success" id="success" hidden>
+                <h2>Payment received</h2>
+                <p id="successMsg"></p>
+                <a href="reservations.html">View reservations</a>
+            </div>
+        </div>
+    </main>
+    <script src="payment.js"></script>
+</body>
+</html>

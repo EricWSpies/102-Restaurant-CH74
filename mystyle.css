@@ -203,7 +203,7 @@ nav a {
 .site-footer p { margin: 0; }
 
 /* mobile */
-@media (max-width: 700px) {
+@media (max-width: 600px) {
     .navigation {
         flex-direction: column;
     }
@@ -215,9 +215,17 @@ nav a {
 
     .dish-options-container {
         flex-direction: column;
+        
     }
 
     .dish-option {
-        flex-basis: auto;
+        margin-bottom: 20px;
+    }
+
+    .dish-month-img{
+        width: 100%;
+    }
+    .dish-month-text{
+        width: 100%;
     }
 }
